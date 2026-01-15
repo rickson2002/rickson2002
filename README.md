@@ -5,8 +5,6 @@
 [![](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white
 )](https://www.instagram.com/rickson180/)
 
-![Rickson's GitHub stats](https://github-readme-stats.vercel.app/api?username=rickson2002&show_icons=true&theme=dracula)
-
 
 ## Tecnologia que eu uso nos meus dias 😬
 
