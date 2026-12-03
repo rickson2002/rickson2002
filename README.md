@@ -51,6 +51,8 @@ Apaixonado por tecnologia, educação e por criar soluções web que facilitam o
 
 ---
 
+---
+
 ### 📊 Estatísticas no GitHub
 
 <p align="left">
